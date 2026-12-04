@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BMTC busiest stops</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>BMTC busiest stops</h1>
+    <nav>
+      <a href="#stops">Stops</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <form class="filter-form">
+      <label for="stop-search">Filter by stop name</label>
+      <input id="stop-search" name="stop-search" type="text" placeholder="e.g. Majestic">
+      <button type="submit">Filter</button>
+    </form>
+
+    <section id="stops">
+      <h2>Busiest stops</h2>
+
+      <div class="cards">
+        <article class="stop-card">
+          <h3>Majestic</h3>
+          <p>Corridor: City centre</p>
+          <p>61,200 boardings a day</p>
+        </article>
+
+        <article class="stop-card">
+          <h3>Silk Board</h3>
+          <p>Corridor: Outer Ring Road</p>
+          <p>48,000 boardings a day</p>
+        </article>
+
+        <article class="stop-card">
+          <h3>Hebbal</h3>
+          <p>Corridor: Airport Road</p>
+          <p>35,500 boardings a day</p>
+        </article>
+
+        <article class="stop-card">
+          <h3>KR Puram</h3>
+          <p>Corridor: Old Madras Road</p>
+          <p>31,800 boardings a day</p>
+        </article>
+
+        <article class="stop-card">
+          <h3>Shivajinagar</h3>
+          <p>Corridor: City centre</p>
+          <p>29,400 boardings a day</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about">
+    <p>Data: training sample from the IndiLearn course (not official BMTC figures).</p>
+  </footer>
+
+</body>
+</html>

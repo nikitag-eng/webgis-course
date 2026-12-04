@@ -1,0 +1,128 @@
+/* ---------- Basics for the whole page ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #1f2937;
+  background: #f8fafc;
+  line-height: 1.5;
+}
+
+/* ---------- Header: title on the left, links on the right ---------- */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: #14532d;
+  color: white;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 16px;
+}
+
+.site-header a {
+  color: white;
+}
+
+/* Clear outline when moving with the keyboard (Tab key) */
+a:focus-visible,
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+/* ---------- Main area ---------- */
+main {
+  padding: 16px;
+}
+
+/* ---------- Filter form ---------- */
+.filter-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.filter-form label {
+  font-weight: bold;
+  width: 100%;
+}
+
+.filter-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.filter-form button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #14532d;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* ---------- Grid of stop cards ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.stop-card {
+  padding: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+}
+
+.stop-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+}
+
+.stop-card p {
+  margin: 4px 0;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  padding: 16px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+/* ---------- Bigger screens (laptop) ---------- */
+@media (min-width: 700px) {
+  .site-header h1 {
+    font-size: 2rem;
+  }
+
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
+  }
+}
