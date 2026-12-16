@@ -1,0 +1,54 @@
+﻿=== 1. All parks ===
+Total number of parks: 6
+P001 - Cubbon Park - Zone: East
+P002 - Lalbagh - Zone: South
+P003 - JP Park - Zone: West
+P004 - Sankey Tank Park - Zone: West
+P005 - Freedom Park - Zone: East
+P006 - Bugle Rock Park - Zone: South
+
+=== 2. Search ===
+{
+  parkId: 'P002',
+  name: 'Lalbagh',
+  zone: 'South',
+  coordinates: [ 77.585, 12.9507 ],
+  dailyVisitors: 1500,
+  hasPlayground: false
+}
+Park with ID P999 not found.
+
+=== 3. Filter ===
+Parks in the East zone:
+  - Cubbon Park
+  - Freedom Park
+Parks with a playground:
+  - Cubbon Park
+  - JP Park
+  - Sankey Tank Park
+  - Bugle Rock Park
+Parks with more than 700 visitors:
+  - Cubbon Park
+  - Lalbagh
+  - Sankey Tank Park
+
+=== 4. Statistics ===
+Total daily visitors: 4850
+Parks with a playground: 4
+Parks in each zone: { East: 2, South: 2, West: 2 }
+
+=== 5. Coordinate validation ===
+P001 Cubbon Park -> OK
+P002 Lalbagh -> OK
+P003 JP Park -> OK
+P004 Sankey Tank Park -> Coordinates look reversed (latitude entered first)
+P005 Freedom Park -> OK
+P006 Bugle Rock Park -> Longitude or latitude is missing or not a number
+Test [2.35, 48.85] (Paris): Coordinates are outside India
+Test "abc": Coordinates are missing or not a pair
+
+=== 6. Incorrect records ===
+WARNING: 2 park record(s) have invalid coordinates:
+  [!] P004 - Sankey Tank Park : Coordinates look reversed (latitude entered first)
+  [!] P006 - Bugle Rock Park : Longitude or latitude is missing or not a number
+Original dataset still has 6 parks.
